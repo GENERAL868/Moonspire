@@ -40,7 +40,7 @@ open('app/AndroidManifest.xml','w').write(X+'''<manifest %s package="com.midnigh
 <uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
 <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/><uses-permission android:name="android.permission.WAKE_LOCK"/>
 <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/><uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
-<application android:label="@string/app" android:icon="@drawable/ic" android:theme="@style/T" android:allowBackup="true" android:supportsRtl="true">
+<application android:label="@string/app" android:icon="@drawable/ic" android:theme="@style/T" android:allowBackup="false" android:supportsRtl="true">
 <activity android:name=".Home" android:exported="true" android:windowSoftInputMode="adjustResize"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
 <receiver android:name=".Act" android:exported="false"/>
 <service android:name=".Music" android:exported="false"/>

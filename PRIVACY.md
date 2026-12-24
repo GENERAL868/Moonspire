@@ -13,7 +13,7 @@ That's all of it. Until you choose a city, no weather is requested.
 
 ## What stays on your phone
 
-Your city, your settings, and which design is on which widget. A music file of your own is played from where it is, and never copied or sent. Android may include the settings in your phone's own backup.
+Your city, your settings, and which design is on which widget. A music file of your own is played from where it is, and never copied or sent. The app keeps itself out of Android's cloud backup, so your city doesn't end up there either.
 
 ## Permissions
 
