@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><string name="app">منتصف الليل</string><style name="T" parent="@android:style/Theme.Material.NoActionBar"><item name="android:colorAccent">#E8A058</item><item name="android:statusBarColor">#0C0A10</item><item name="android:navigationBarColor">#0C0A10</item><item name="android:windowBackground">@color/g</item></style><color name="g">#0C0A10</color></resources>

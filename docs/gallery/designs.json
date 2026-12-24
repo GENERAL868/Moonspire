@@ -1,0 +1,74 @@
+[
+ {
+  "key": "clock",
+  "en": "Clock Tower",
+  "ar": "برج الساعة",
+  "room": "clock"
+ },
+ {
+  "key": "street",
+  "en": "Street of Lamps",
+  "ar": "شارع المصابيح",
+  "room": "clock"
+ },
+ {
+  "key": "bottles",
+  "en": "Bottle Laboratory",
+  "ar": "مختبر القوارير",
+  "room": "clock"
+ },
+ {
+  "key": "card1",
+  "en": "Keeper of the Bell",
+  "ar": "حارس الجرس",
+  "room": "card"
+ },
+ {
+  "key": "card2",
+  "en": "Glass Duellist",
+  "ar": "مبارزة الزجاج",
+  "room": "card"
+ },
+ {
+  "key": "card3",
+  "en": "Archer of the Mist",
+  "ar": "رامية الضباب",
+  "room": "card"
+ },
+ {
+  "key": "carriage",
+  "en": "Night Carriage",
+  "ar": "عربة الليل",
+  "room": "clock"
+ },
+ {
+  "key": "candles",
+  "en": "Altar of Candles",
+  "ar": "مذبح الشموع",
+  "room": "clock"
+ },
+ {
+  "key": "gate",
+  "en": "Iron Gate",
+  "ar": "بوابة الحديد",
+  "room": "clock"
+ },
+ {
+  "key": "bridge",
+  "en": "Moon over the Bridge",
+  "ar": "قمر الجسر",
+  "room": "clock"
+ },
+ {
+  "key": "rose",
+  "en": "Rose Window",
+  "ar": "نافذة الوردة",
+  "room": "clock"
+ },
+ {
+  "key": "gazette",
+  "en": "Midnight Gazette",
+  "ar": "جريدة منتصف الليل",
+  "room": "clock"
+ }
+]
