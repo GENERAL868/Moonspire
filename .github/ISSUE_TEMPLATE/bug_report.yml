@@ -1,0 +1,33 @@
+name: Bug report · بلاغ عن خطأ
+description: Something doesn't work as it should · شيء لا يعمل كما يجب
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? · ماذا حدث؟
+      description: English or Arabic. A screenshot of the widget or the app helps the most. · بالعربية أو الإنجليزية، وصورة الشاشة تساعد كثيرًا.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version · الجوال وإصدار أندرويد
+      placeholder: Galaxy S24 Ultra, Android 16
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version · إصدار التطبيق
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: input
+    id: design
+    attributes:
+      label: Which design? · أي تصميم؟
+  - type: textarea
+    id: extra
+    attributes:
+      label: Error report, or anything else · تقرير الخطأ أو أي شيء آخر

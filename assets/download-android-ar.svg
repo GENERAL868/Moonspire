@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="48" viewBox="0 0 248 48" role="img" aria-label="تنزيل لأندرويد">
+  <path d="M20 1h208c6 1 14 12 19 23-5 11-13 22-19 23H20C14 46 6 35 1 24 6 13 14 2 20 1z" fill="#F2B65C"/>
+  <path transform="translate(204 12)" d="M12 4v11M7 10l5 5 5-5M4 19h16" fill="none" stroke="#1A1008" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="116" y="30" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Noto Sans', 'Noto Sans Arabic', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1A1008">تنزيل لأندرويد</text>
+</svg>

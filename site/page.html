@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="{lang}" dir="{dir}" data-night="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moonspire: {title}</title>
+<meta name="description" content="{description}">
+<meta name="theme-color" content="#0d131c">
+<meta property="og:title" content="Moonspire">
+<meta property="og:description" content="{description}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://general868.github.io/Moonspire/{path}">
+<meta property="og:image" content="https://general868.github.io/Moonspire/img/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://general868.github.io/Moonspire/{path}">
+<link rel="alternate" hreflang="en" href="https://general868.github.io/Moonspire/">
+<link rel="alternate" hreflang="ar" href="https://general868.github.io/Moonspire/ar/">
+<link rel="icon" href="{root}img/icon.png">
+<link rel="preload" href="{root}fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{root}style.css">
+</head>
+<body>
+<header class="sky">
+  <nav>
+    <a class="mark" href="./" aria-label="Moonspire">Moonspire</a>
+    <span class="links"><a href="{other}" hreflang="{otherlang}" lang="{otherlang}">{othername}</a><a href="{github}">GitHub</a></span>
+  </nav>
+  <canvas class="moon" width="360" height="360" role="img" aria-label="{moon}"></canvas>
+  <div class="lantern" aria-hidden="true"><i class="glow"></i><img src="{root}img/lantern.webp" width="480" height="816" alt=""><i class="flame"></i></div>
+  <div class="now">
+    <p class="time" dir="ltr"><time></time></p>
+    <p class="date"></p>
+    <h1>{h1}</h1>
+    <p class="lead">{lead}</p>
+    <p class="act"><a class="blade" href="{download}">{button}</a><span class="need">{need}</span></p>
+  </div>
+  <div class="city" aria-hidden="true"></div>
+</header>
+<main>
+  <section class="nights" aria-labelledby="nights">
+    <div><h2 id="nights">{nights}</h2><p>{nightstext}</p></div>
+    <div class="panes" role="radiogroup" aria-labelledby="nights">{panes}</div>
+  </section>
+  <section class="show">
+    <picture><source media="(prefers-reduced-motion: reduce)" srcset="{root}img/still.webp"><img src="{root}img/demo.webp" width="1280" height="756" alt="{demo}" loading="lazy"></picture>
+  </section>
+  <section class="gallery" aria-labelledby="gallery">
+    <h2 id="gallery">{gallery}</h2>
+    <div class="rooms" role="group" aria-label="{filter}">{rooms}</div>
+    <ul class="frames">{frames}</ul>
+  </section>
+  <section class="install" aria-labelledby="install">
+    <h2 id="install">{install}</h2>
+    <ol>{steps}</ol>
+    <p class="act"><a class="blade" href="{download}">{button}</a><span class="need">{need}</span></p>
+  </section>
+</main>
+<footer>
+  <p>{foot}</p>
+  <p><a href="{github}">{source}</a><a href="{github}/blob/main/{changelog}">{changes}</a><a href="{github}/blob/main/PRIVACY.md">{privacy}</a><a href="{github}/issues">{report}</a></p>
+</footer>
+<dialog aria-labelledby="name"><form method="dialog"><button aria-label="{close}">✕</button></form><img alt=""><h3 id="name"></h3><p></p></dialog>
+<script src="{root}script.js"></script>
+</body>
+</html>

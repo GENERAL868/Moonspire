@@ -1,0 +1,15 @@
+name: Idea · فكرة
+description: A design or a feature you would like · تصميم أو ميزة تتمناها
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like? · ماذا تتمنى؟
+      description: For a design, say what it shows and what it looks like. Original ideas only, please. · للتصميم، اذكر ما يعرضه وشكله. أفكار أصلية فقط من فضلك.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today? · كيف تفعل ذلك الآن؟

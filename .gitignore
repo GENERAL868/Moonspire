@@ -1,0 +1,11 @@
+bin/
+dist/
+png/
+_site/
+__pycache__/
+*.jks
+*.keystore
+*.apk
+*.idsig
+test/cls/
+app/src/**/W_*.java

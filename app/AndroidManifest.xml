@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.midnight.hours" android:versionCode="10" android:versionName="1.0">
+<uses-sdk android:minSdkVersion="23" android:targetSdkVersion="33"/>
+<uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/><uses-permission android:name="android.permission.WAKE_LOCK"/>
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/><uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+<application android:label="@string/app" android:icon="@drawable/ic" android:theme="@style/T" android:allowBackup="false" android:supportsRtl="true">
+<activity android:name=".Home" android:exported="true" android:windowSoftInputMode="adjustResize"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+<receiver android:name=".Act" android:exported="false"/>
+<service android:name=".Music" android:exported="false"/>
+<service android:name=".Job" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE"/>
+<receiver android:name=".W_clock" android:label="برج الساعة" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_clock"/></receiver>
+<receiver android:name=".W_street" android:label="شارع المصابيح" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_street"/></receiver>
+<receiver android:name=".W_bottles" android:label="مختبر القوارير" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_bottles"/></receiver>
+<receiver android:name=".W_card1" android:label="حارس الجرس" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_card1"/></receiver>
+<receiver android:name=".W_card2" android:label="مبارزة الزجاج" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_card2"/></receiver>
+<receiver android:name=".W_card3" android:label="رامية الضباب" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_card3"/></receiver>
+<receiver android:name=".W_rose" android:label="نافذة الوردة" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_rose"/></receiver>
+<receiver android:name=".W_gate" android:label="بوابة الحديد" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_gate"/></receiver>
+<receiver android:name=".W_gazette" android:label="جريدة منتصف الليل" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_gazette"/></receiver>
+<receiver android:name=".W_bridge" android:label="قمر الجسر" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_bridge"/></receiver>
+<receiver android:name=".W_carriage" android:label="عربة الليل" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_carriage"/></receiver>
+<receiver android:name=".W_candles" android:label="مذبح الشموع" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/i_candles"/></receiver>
+</application></manifest>

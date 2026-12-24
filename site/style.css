@@ -1,0 +1,84 @@
+@font-face { font-family: Bodoni; src: url(fonts/bodoni.woff2); font-display: swap }
+@font-face { font-family: Pirata; src: url(fonts/pirata.woff2); font-display: swap }
+@font-face { font-family: Fell; src: url(fonts/fell.woff2); font-display: swap }
+@font-face { font-family: Ruqaa; src: url(fonts/ruqaa.woff2); font-display: swap }
+@font-face { font-family: Messiri; src: url(fonts/messiri.woff2); font-display: swap }
+/* The four nights of the app: the sky above, the sky below, the light */
+:root { --top: #0d131c; --low: #34424f; --light: #f2b65c; --bone: #f1e7d2; --soft: #aeb6c0; --stone: #171a22; --brass: #b98f4e; --text: Fell, Georgia, serif; --head: Fell, Georgia, serif; color-scheme: dark }
+[data-night="1"] { --top: #16070c; --low: #64202c; --light: #f3a878 }
+[data-night="2"] { --top: #07120e; --low: #285044; --light: #d3de84 }
+[data-night="3"] { --top: #110b1d; --low: #4b3866; --light: #e9b4c4 }
+[lang=ar] { --text: Messiri, Bodoni, Tahoma, serif; --head: Ruqaa, Bodoni, Messiri, serif }
+* { box-sizing: border-box; margin: 0 }
+html { background: #0b0d14; scroll-behavior: smooth }
+body { font: 1.2rem/1.6 var(--text); color: var(--bone); background: #0b0d14; -webkit-text-size-adjust: 100% }
+a { color: inherit; text-decoration-color: var(--light); text-underline-offset: .25em; text-decoration-thickness: 1px }
+:focus-visible { outline: 2px solid var(--bone); outline-offset: 4px }
+h2 { font: 400 clamp(2rem, 5vw, 3.2rem)/1.2 var(--head); text-wrap: balance }
+
+.sky { position: relative; min-height: max(100svh, 46rem); overflow: hidden; background: linear-gradient(var(--top), var(--low) 82%); transition: background .6s; isolation: isolate }
+nav { display: flex; justify-content: space-between; align-items: baseline; padding: 1.5rem clamp(1.25rem, 5vw, 5rem); position: relative; z-index: 3 }
+.mark { font: 2.1rem/1 Pirata, serif; text-decoration: none }
+.links { display: flex; gap: 1.75rem }
+.moon { position: absolute; width: clamp(5rem, 11vw, 9.5rem); height: auto; top: 4.5rem; inset-inline-start: 41vw; filter: drop-shadow(0 0 2.2rem rgb(242 225 190 / .28)) }
+.lantern { position: absolute; z-index: 1; --w: clamp(8.5rem, 21vw, 19rem); width: var(--w); inset-inline-end: clamp(-1.5rem, 6vw, 9rem); top: clamp(4.5rem, 10vh, 8rem); transform-origin: 50% -40vh; animation: sway 9s ease-in-out infinite alternate }
+.lantern::before { content: ""; position: absolute; left: 50%; bottom: calc(100% - .4rem); width: 2px; height: 3.2rem; background: linear-gradient(transparent, #2f2a26 70%) }
+.lantern img { width: 100%; height: auto; display: block; position: relative }
+.glow { position: absolute; inset: -90% -130%; background: radial-gradient(closest-side, color-mix(in srgb, #f09a3c 60%, var(--light)) 0, transparent); opacity: .42; animation: breathe 3.1s ease-in-out infinite alternate }
+.flame { position: absolute; width: 47%; aspect-ratio: 200 / 240; left: 26.5%; top: 41.5%; background: url(img/flame.webp) 0 0 / 1000% 100%; animation: burn .9s steps(10) infinite }
+@keyframes burn { to { background-position: 111.11% 0 } }
+@keyframes breathe { from { opacity: .34 } to { opacity: .48 } }
+@keyframes sway { from { transform: rotate(-.9deg) } to { transform: rotate(.9deg) } }
+.now { position: relative; z-index: 2; padding: clamp(5rem, 13vh, 11rem) clamp(1.25rem, 5vw, 5rem) 11rem; max-width: 62rem }
+.time { font: clamp(6.2rem, min(19vw, 30vh), 16rem)/.86 Bodoni, "Bodoni MT", Didot, serif; margin-inline-start: -.03em; text-shadow: 0 .04em .12em rgb(0 0 0 / .5); font-feature-settings: "lnum" }
+[dir=rtl] .time { text-align: right }
+.date { font: clamp(1.7rem, 4vw, 2.7rem)/1.3 var(--head); color: var(--light); margin: .35em 0 1.1em }
+h1 { font: 400 clamp(1.5rem, 3.2vw, 2.15rem)/1.3 var(--text); max-width: 24em; text-wrap: balance }
+.lead { color: #d8dade; max-width: 34em; margin-top: .5rem }
+.act { margin-top: 1.9rem; display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.4rem }
+.need { color: #d8dade; font-size: 1.05rem }
+.blade { display: inline-block; padding: .85rem 2.8rem; color: #1a1008; background: var(--light); text-decoration: none; font-size: 1.25rem; clip-path: polygon(1.15rem 0, calc(100% - 1.15rem) 0, calc(100% - .35rem) 32%, 100% 50%, calc(100% - .35rem) 68%, calc(100% - 1.15rem) 100%, 1.15rem 100%, .35rem 68%, 0 50%, .35rem 32%); transition: background .6s, filter .2s }
+.blade:hover { filter: brightness(1.12) }
+.blade:focus-visible { outline: none; filter: brightness(1.35) }
+.city, .city::before { position: absolute; inset-inline: 0; bottom: 0; height: clamp(9rem, 24vh, 15rem); background: url(img/city-front.webp) 50% 100% / auto 100% repeat-x }
+.city::before { content: ""; background-image: url(img/city-back.webp); background-position-x: 38%; height: 135%; z-index: -1; opacity: .8 }
+.city::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, #0b0d14) }
+
+main > section { padding: clamp(3.5rem, 9vw, 7.5rem) clamp(1.25rem, 5vw, 5rem) 0; max-width: 92rem; margin: auto }
+.nights { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 2rem 4rem }
+.nights p, .install li { color: var(--soft); max-width: 34em }
+.nights p { margin-top: .5rem }
+.panes { display: flex; gap: .9rem }
+.panes button { width: 4.4rem; height: 6.4rem; border: 0; padding: 0; cursor: pointer; background: linear-gradient(var(--a), var(--b)); clip-path: path("M0 102V44C2 24 16 10 35 0 54 10 68 24 70 44V102Z"); position: relative }
+.panes button::after { content: ""; position: absolute; left: 50%; top: 58%; width: 1.25rem; height: 1.25rem; margin: -.625rem; border-radius: 50%; background: var(--c); transition: scale .25s }
+.panes [aria-checked=true]::after { scale: 1.9 }
+.panes button:focus-visible { outline: none; filter: brightness(1.7) }
+.show img { width: 100%; height: auto; display: block }
+
+.rooms { display: flex; flex-wrap: wrap; gap: .4rem 1.8rem; margin: 1.1rem 0 2.2rem }
+.rooms button { font: inherit; color: var(--soft); background: none; border: 0; border-bottom: 2px solid transparent; padding: .45rem 0; cursor: pointer }
+.rooms button:hover { color: var(--bone) }
+.rooms [aria-pressed=true] { color: var(--light); border-color: currentColor }
+.frames { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 2rem 1.5rem; align-items: end }
+.frames button { display: block; width: 100%; font: 1.2rem/1.4 var(--text); color: inherit; background: none; border: 0; padding: 0; text-align: start; cursor: pointer }
+[lang=ar] .frames button { font: 1.5rem/1.5 var(--head) }
+.frames img { width: 100%; height: auto; display: block; margin-bottom: .55rem }
+.frames button:hover img { filter: brightness(1.14) }
+.install ol { counter-reset: s; list-style: none; padding: 0; margin-top: 1.6rem; display: grid; gap: 1.1rem }
+.install li { counter-increment: s; display: flex; gap: 1.2rem; align-items: baseline }
+.install li::before { content: counter(s); font: 2.6rem/1 Bodoni, serif; color: var(--light); min-width: 1.6rem }
+footer { margin-top: clamp(4rem, 10vw, 8rem); padding: 2.5rem clamp(1.25rem, 5vw, 5rem) 3rem; background: var(--stone); color: var(--soft) }
+footer p + p { margin-top: .8rem; display: flex; flex-wrap: wrap; gap: .4rem 1.8rem }
+
+dialog { margin: auto; border: 0; padding: 1.25rem 1.25rem 1.75rem; width: min(100vw - 2rem, 62rem); max-height: 94svh; background: var(--stone); color: var(--bone) }
+dialog::backdrop { background: rgb(5 6 10 / .86) }
+dialog img { width: 100%; max-height: 66svh; object-fit: contain; display: block }
+dialog h3 { font: 400 2rem/1.3 var(--head); color: var(--light); margin-top: .8rem }
+dialog p { color: var(--soft) }
+dialog button { font: 1.2rem/1 sans-serif; width: 3rem; height: 3rem; color: var(--bone); background: none; border: 0; cursor: pointer; display: block; margin-inline-start: auto }
+@media (max-width: 44rem) {
+  .now { padding-top: 21rem }
+  .lantern { top: 4.6rem; inset-inline-end: 1.4rem }
+  .moon { top: 7.5rem; width: 5.6rem; inset-inline-start: 1.25rem }
+}
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important } html { scroll-behavior: auto } }

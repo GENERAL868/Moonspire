@@ -1,0 +1,88 @@
+{
+ "en": {
+  "words": {
+   "title": "twelve Gothic-Victorian widgets for Android",
+   "description": "Twelve Gothic-Victorian widgets for Android: clocks, weather and music, with original art. Free, open source, no ads.",
+   "moon": "Tonight's moon",
+   "h1": "Twelve Gothic-Victorian widgets for your Android Home screen",
+   "lead": "Clocks, weather and music, drawn and composed for this app alone. Free and open source, with no ads and no account.",
+   "button": "Download for Android",
+   "need": "Version 1.0, for Android 6.0 and later",
+   "nights": "Choose your night",
+   "nightstext": "The project has four nights. Try them on this page.",
+   "demo": "The widgets on a Home screen: flames, bells and ravens that move",
+   "gallery": "The 12 designs",
+   "filter": "Show only",
+   "install": "Put one on your phone",
+   "foot": "Code under the MIT License. Art, music and sounds under CC BY 4.0. Weather data by Open-Meteo.com.",
+   "source": "Source code",
+   "changes": "What changed",
+   "privacy": "Privacy",
+   "report": "Report a problem",
+   "close": "Close"
+  },
+  "nights": [
+   "Night of fog",
+   "Crimson night",
+   "Green gaslight",
+   "Violet dawn"
+  ],
+  "all": "All",
+  "rooms": {
+   "clock": "Clocks",
+   "sky": "Weather and sky",
+   "date": "Calendars",
+   "music": "Music",
+   "power": "Battery",
+   "card": "Cards"
+  },
+  "steps": [
+   "Download the file on your phone and open it.",
+   "Android asks once whether your browser may install apps. Allow it, go back, and install.",
+   "Open the app and choose your city. Then pick a design and add it to the Home screen."
+  ]
+ },
+ "ar": {
+  "words": {
+   "title": "اثنا عشر ودجت بطابع قوطي فيكتوري لأندرويد",
+   "description": "ودجت بطابع قوطي فيكتوري لأندرويد: ساعات وطقس وموسيقى برسوم أصلية. مجاني ومفتوح المصدر وبلا إعلانات.",
+   "moon": "قمر الليلة",
+   "h1": "اثنا عشر ودجت بطابع قوطي فيكتوري لشاشتك الرئيسية",
+   "lead": "ساعات وطقس وموسيقى، رُسمت ولُحّنت لهذا التطبيق وحده. مجاني ومفتوح المصدر، بلا إعلانات ولا حساب.",
+   "button": "تنزيل لأندرويد",
+   "need": "الإصدار 1.0، لأندرويد 6 وما بعده",
+   "nights": "اختر ليلك",
+   "nightstext": "للمشروع أربعة ألوان لليل. جرّبها على هذه الصفحة.",
+   "demo": "الودجت على الشاشة الرئيسية: لهب وأجراس وغربان تتحرك",
+   "gallery": "التصاميم الاثنا عشر",
+   "filter": "اعرض فقط",
+   "install": "ضعه في جوالك",
+   "foot": "الكود برخصة MIT، والرسوم والموسيقى والأصوات برخصة CC BY 4.0. بيانات الطقس من Open-Meteo.com.",
+   "source": "الكود المصدري",
+   "changes": "ما الجديد",
+   "privacy": "الخصوصية",
+   "report": "أبلغ عن مشكلة",
+   "close": "إغلاق"
+  },
+  "nights": [
+   "ليل الضباب",
+   "ليل قرمزي",
+   "غاز أخضر",
+   "بنفسج السَّحَر"
+  ],
+  "all": "الكل",
+  "rooms": {
+   "clock": "ساعات",
+   "sky": "طقس وسماء",
+   "date": "تقويم",
+   "music": "موسيقى",
+   "power": "بطارية",
+   "card": "بطاقات"
+  },
+  "steps": [
+   "نزّل الملف في جوالك وافتحه.",
+   "يسألك أندرويد مرة واحدة هل تسمح للمتصفح بتثبيت التطبيقات. اسمح له، ثم ارجع وثبّت.",
+   "افتح التطبيق واختر مدينتك، ثم اختر تصميمًا وأضفه إلى الشاشة الرئيسية."
+  ]
+ }
+}
