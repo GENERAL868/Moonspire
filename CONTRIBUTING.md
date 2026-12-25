@@ -4,7 +4,7 @@ Thanks for helping. Bug reports, translations, designs and pull requests are all
 
 ## Reporting bugs and ideas
 
-Open an [issue](https://github.com/GENERAL868/Moonspire/issues/new/choose) and pick a template. For bugs, a screenshot, your phone and its Android version help the most. 
+Open an [issue](https://github.com/GENERAL868/Moonspire/issues/new/choose) and pick a template. For bugs, a screenshot, your phone and its Android version help the most. If the app shows a button to copy an error report, paste that too; it holds no personal data.
 
 Security problems go through [private reporting](SECURITY.md), not public issues.
 
@@ -19,6 +19,7 @@ Moonspire draws on the look of an era, not on anyone's game, film or brand. Plea
 
   ```sh
   python3 build.py && python3 check.py dist/*.apk
+  python3 tools/gallery.py
   ```
 
 - Match the style around you, and add no libraries: the app has none.

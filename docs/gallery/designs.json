@@ -1,74 +1,66 @@
 [
  {
-  "key": "clock",
-  "en": "Clock Tower",
-  "ar": "برج الساعة",
+  "key": "lamp",
+  "en": "The Last Lantern",
+  "ar": "آخر قنديل",
+  "says": "Time and weather. Make it bigger and the hours appear, then the days",
+  "says_ar": "الوقت والطقس، وكلما كبّرته ظهرت الساعات ثم الأيام",
   "room": "clock"
  },
  {
-  "key": "street",
-  "en": "Street of Lamps",
-  "ar": "شارع المصابيح",
-  "room": "clock"
- },
- {
-  "key": "bottles",
-  "en": "Bottle Laboratory",
-  "ar": "مختبر القوارير",
-  "room": "clock"
- },
- {
-  "key": "card1",
-  "en": "Keeper of the Bell",
-  "ar": "حارس الجرس",
-  "room": "card"
- },
- {
-  "key": "card2",
-  "en": "Glass Duellist",
-  "ar": "مبارزة الزجاج",
-  "room": "card"
- },
- {
-  "key": "card3",
-  "en": "Archer of the Mist",
-  "ar": "رامية الضباب",
-  "room": "card"
- },
- {
-  "key": "carriage",
-  "en": "Night Carriage",
-  "ar": "عربة الليل",
-  "room": "clock"
- },
- {
-  "key": "candles",
-  "en": "Altar of Candles",
-  "ar": "مذبح الشموع",
-  "room": "clock"
- },
- {
-  "key": "gate",
-  "en": "Iron Gate",
-  "ar": "بوابة الحديد",
-  "room": "clock"
- },
- {
-  "key": "bridge",
-  "en": "Moon over the Bridge",
-  "ar": "قمر الجسر",
+  "key": "facade",
+  "en": "Cathedral Front",
+  "ar": "واجهة الكاتدرائية",
+  "says": "A clock with hands in a rose window, and the coming days as windows",
+  "says_ar": "ساعة بعقارب في نافذة وردية، والأيام القادمة نوافذ",
   "room": "clock"
  },
  {
   "key": "rose",
-  "en": "Rose Window",
-  "ar": "نافذة الوردة",
-  "room": "clock"
+  "en": "Rose Calendar",
+  "ar": "تقويم الوردية",
+  "says": "The days of the month in stained glass, with today lit",
+  "says_ar": "أيام الشهر زجاج ملوّن، واليوم مضيء",
+  "room": "date"
  },
  {
-  "key": "gazette",
-  "en": "Midnight Gazette",
-  "ar": "جريدة منتصف الليل",
-  "room": "clock"
+  "key": "belfry",
+  "en": "Belfry",
+  "ar": "برج الأجراس",
+  "says": "Five bells, one for each piece of music",
+  "says_ar": "خمسة أجراس، لكل جرس مقطوعة",
+  "room": "music"
+ },
+ {
+  "key": "stage",
+  "en": "City Theatre",
+  "ar": "مسرح المدينة",
+  "says": "The curtain opens with the music",
+  "says_ar": "الستارة تنفتح مع الموسيقى",
+  "room": "music"
+ },
+ {
+  "key": "ravens",
+  "en": "Ravens on the Wire",
+  "ar": "غربان الأسلاك",
+  "says": "The birds take off as the tune goes on",
+  "says_ar": "الطيور تطير مع تقدم اللحن",
+  "room": "music"
+ },
+ {
+  "key": "wheel",
+  "en": "Night Wheel",
+  "ar": "عجلة الليل",
+  "says": "A piece for each watch of the night, and a mixer for rain, wind and fire",
+  "says_ar": "مقطوعة لكل وقت من الليل، وخلّاط مطر وريح ونار",
+  "room": "music"
+ },
+ {
+  "key": "candles",
+  "en": "Battery Chandelier",
+  "ar": "ثريا البطارية",
+  "says": "The candles still burning are your battery",
+  "says_ar": "عدد الشموع المشتعلة هو شحن الجوال",
+  "room": "power"
  }
 ]

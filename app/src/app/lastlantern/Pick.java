@@ -1,0 +1,17 @@
+package app.lastlantern;
+import android.app.Activity; import android.appwidget.AppWidgetManager; import android.content.*; import android.graphics.Bitmap; import android.os.*; import android.view.*; import android.widget.*; import app.lastlantern.core.*;
+/** The settings of one widget: its design and the colour of its night. */
+public class Pick extends Activity {
+    private int id; private boolean alive = true;
+    @Override protected void onCreate(Bundle b) {
+        super.onCreate(b); id = getIntent().getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, 0); final Intent r = new Intent().putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, id); setResult(RESULT_CANCELED, r); if (id == 0) { finish(); return; }
+        final Ui u = new Ui(this); final ScrollView v = new ScrollView(this); v.setBackgroundColor(Ui.BG); v.setClipToPadding(false); v.setLayoutDirection(View.LAYOUT_DIRECTION_RTL); LinearLayout p = u.col(); p.setPadding(u.px(16), u.px(8), u.px(16), u.px(40)); v.addView(p); setContentView(v); v.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() { @Override public WindowInsets onApplyWindowInsets(View w, WindowInsets i) { v.setPadding(0, i.getSystemWindowInsetTop(), 0, i.getSystemWindowInsetBottom()); return i; } });
+        final SharedPreferences s = Store.p(this); p.addView(u.text("هذا الودجت", 32, Ui.INK, "ruqaa"), u.full(8)); u.choice(p, "لون الليل", Art.MOOD, s.getInt("m" + id, s.getInt("mood", 0)), new Ui.Picked() { @Override public void at(int i) { s.edit().putInt("m" + id, i).commit(); now(); } }); p.addView(u.text("التصميم", 16, Ui.SOFT, "messiri"), u.full(18));
+        final ImageView[] shot = new ImageView[8];
+        for (int i = 0; i < 8; i++) { final int k = i; LinearLayout l = u.col(); l.setPadding(u.px(12), u.px(12), u.px(12), u.px(12)); l.setBackground(u.press(u.box(Ui.CARD, Ui.EDGE, 26), 26)); shot[i] = new ImageView(this); shot[i].setAdjustViewBounds(true); shot[i].setMinimumHeight(u.px(80)); l.addView(shot[i], u.full(0)); l.addView(u.text(Art.NAMES[i], 22, Ui.INK, "ruqaa"), u.full(8)); l.setContentDescription(Art.NAMES[i]); l.setAccessibilityDelegate(Ui.asButton); l.setOnClickListener(new View.OnClickListener() { @Override public void onClick(View w) { s.edit().putString("d" + id, Art.KEYS[k]).commit(); setResult(RESULT_OK, r); now(); finish(); } }); p.addView(l, u.full(10)); }
+        p.addView(u.button("إبقاء التصميم الحالي", true, new View.OnClickListener() { @Override public void onClick(View w) { setResult(RESULT_OK, r); now(); finish(); } }), u.full(16)); final Handler h = new Handler(Looper.getMainLooper()); final int w = getResources().getDisplayMetrics().widthPixels - u.px(56);
+        new Thread() { @Override public void run() { try { for (int i = 0; i < 8 && alive; i++) { final int k = i; M m = Store.model(Pick.this, id); m.moving = false; m.open = 1; int hh = i == 3 ? 340 : i == 4 || i == 5 ? 640 : i == 7 ? 760 : 1150; final Bitmap q = Pen.paint(Pick.this, Art.KEYS[i], m, w * 3 / 4, w * 3 / 4 * hh / 1200, 1200, hh, u.px(20)); h.post(new Runnable() { @Override public void run() { shot[k].setImageBitmap(q); } }); } } catch (RuntimeException e) { App.note(Pick.this, e); } } }.start();
+    }
+    private void now() { final Context c = getApplicationContext(); final int q = id; new Thread() { @Override public void run() { String k = Show.list(c).get(q); if (k != null) Show.one(c, q, k); Clock.set(c); } }.start(); }
+    @Override protected void onDestroy() { alive = false; super.onDestroy(); }
+}

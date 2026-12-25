@@ -14,7 +14,7 @@ Please report it privately through GitHub: [Security → Report a vulnerability]
 |---|---|
 | A fake or changed app file | Every release is built on GitHub from the public code, with a signed proof you can check, and carries the same signing key. Android refuses an update signed with another |
 | Other apps driving the widgets or the music | The parts that act on a tap aren't open to other apps, and the messages between them can't be changed on the way |
-| A harmful or broken reply from the weather service | HTTPS only, and the last good weather stays when a reply can't be read |
+| A harmful or broken reply from the weather service | HTTPS only, a size limit, and the last good weather stays when a reply can't be read |
 | Known holes in libraries | There are none in the app: it uses only Android itself |
 
 The signing certificate's SHA-256 fingerprint:
