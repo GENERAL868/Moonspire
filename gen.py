@@ -29,12 +29,19 @@ open('app/AndroidManifest.xml','w').write(X+'''<manifest %s package="app.lastlan
 <activity android:name=".Home" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="adjustResize"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
 <activity android:name=".Pick" android:exported="true"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/></intent-filter></activity>
 <receiver android:name=".Act" android:exported="false"/>
-<receiver android:name=".Boot" android:exported="true"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/></intent-filter></receiver>
+<receiver android:name=".Boot" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/></intent-filter></receiver>
 <service android:name=".Music" android:exported="false" android:initOrder="2"/>
 <service android:name=".Clock" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE"/>
 %s</application></manifest>'''.replace('@CODE@',VERSION.replace('.','')).replace('@VERSION@',VERSION)%(A,P,rc))
 open('app/src/app/lastlantern/Boot.java','w').write('''package app.lastlantern;
 import android.content.*;
 /** Hears the system: a start of the phone, a changed clock, an update of the app. */
-public class Boot extends BroadcastReceiver { @Override public void onReceive(Context c, Intent i) { c.sendBroadcast(new Intent(c, Act.class).setAction("system").addFlags(Intent.FLAG_RECEIVER_FOREGROUND)); } }
+public class Boot extends BroadcastReceiver {
+    private static final java.util.List<String> KNOWN = java.util.Arrays.asList(Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED, Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED);
+
+    @Override public void onReceive(Context c, Intent i) {
+        if (!KNOWN.contains(i.getAction())) return;
+        c.sendBroadcast(new Intent(c, Act.class).setAction("system").addFlags(Intent.FLAG_RECEIVER_FOREGROUND));
+    }
+}
 ''')
