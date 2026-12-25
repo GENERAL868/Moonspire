@@ -1,2 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android" android:minWidth="250dp" android:minHeight="250dp" android:minResizeWidth="180dp" android:minResizeHeight="90dp" android:updatePeriodMillis="1800000" android:initialLayout="@layout/w_bridge" android:previewImage="@drawable/pv_bridge" android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen"/>

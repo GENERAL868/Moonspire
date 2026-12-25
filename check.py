@@ -5,7 +5,7 @@ try:
 except ImportError: pass
 from androguard.core.axml import AXMLPrinter
 from androguard.core.dex import DEX
-PACKAGE='com.midnight.hours'
+PACKAGE='app.lastlantern'
 z=zipfile.ZipFile(sys.argv[1]); bad=[]; xml=AXMLPrinter(z.read('AndroidManifest.xml')).get_xml().decode(); d=DEX(z.read('classes.dex')); mine={c.get_name()[1:-1] for c in d.get_classes()}
 version=open('VERSION').read().strip()
 if 'versionName="%s"'%version not in xml: bad.append('the manifest has another version than VERSION')

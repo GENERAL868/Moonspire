@@ -5,6 +5,7 @@
 @font-face { font-family: Messiri; src: url(fonts/messiri.woff2); font-display: swap }
 /* The four nights of the app: the sky above, the sky below, the light */
 :root { --top: #0d131c; --low: #34424f; --light: #f2b65c; --bone: #f1e7d2; --soft: #aeb6c0; --stone: #171a22; --brass: #b98f4e; --text: Fell, Georgia, serif; --head: Fell, Georgia, serif; color-scheme: dark }
+[data-night="0"] { --top: #0d131c; --low: #34424f; --light: #f2b65c }
 [data-night="1"] { --top: #16070c; --low: #64202c; --light: #f3a878 }
 [data-night="2"] { --top: #07120e; --low: #285044; --light: #d3de84 }
 [data-night="3"] { --top: #110b1d; --low: #4b3866; --light: #e9b4c4 }
@@ -20,7 +21,7 @@ h2 { font: 400 clamp(2rem, 5vw, 3.2rem)/1.2 var(--head); text-wrap: balance }
 nav { display: flex; justify-content: space-between; align-items: baseline; padding: 1.5rem clamp(1.25rem, 5vw, 5rem); position: relative; z-index: 3 }
 .mark { font: 2.1rem/1 Pirata, serif; text-decoration: none }
 .links { display: flex; gap: 1.75rem }
-.moon { position: absolute; width: clamp(5rem, 11vw, 9.5rem); height: auto; top: 4.5rem; inset-inline-start: 41vw; filter: drop-shadow(0 0 2.2rem rgb(242 225 190 / .28)) }
+.moon { position: absolute; width: clamp(5rem, 11vw, 9.5rem); height: auto; top: 4.5rem; inset-inline-start: 49vw; filter: drop-shadow(0 0 2.2rem rgb(242 225 190 / .28)) }
 .lantern { position: absolute; z-index: 1; --w: clamp(8.5rem, 21vw, 19rem); width: var(--w); inset-inline-end: clamp(-1.5rem, 6vw, 9rem); top: clamp(4.5rem, 10vh, 8rem); transform-origin: 50% -40vh; animation: sway 9s ease-in-out infinite alternate }
 .lantern::before { content: ""; position: absolute; left: 50%; bottom: calc(100% - .4rem); width: 2px; height: 3.2rem; background: linear-gradient(transparent, #2f2a26 70%) }
 .lantern img { width: 100%; height: auto; display: block; position: relative }
@@ -49,8 +50,8 @@ main > section { padding: clamp(3.5rem, 9vw, 7.5rem) clamp(1.25rem, 5vw, 5rem) 0
 .nights p, .install li { color: var(--soft); max-width: 34em }
 .nights p { margin-top: .5rem }
 .panes { display: flex; gap: .9rem }
-.panes button { width: 4.4rem; height: 6.4rem; border: 0; padding: 0; cursor: pointer; background: linear-gradient(var(--a), var(--b)); clip-path: path("M0 102V44C2 24 16 10 35 0 54 10 68 24 70 44V102Z"); position: relative }
-.panes button::after { content: ""; position: absolute; left: 50%; top: 58%; width: 1.25rem; height: 1.25rem; margin: -.625rem; border-radius: 50%; background: var(--c); transition: scale .25s }
+.panes button { width: 4.4rem; height: 6.4rem; border: 0; padding: 0; cursor: pointer; background: linear-gradient(var(--top), var(--low)); clip-path: path("M0 102V44C2 24 16 10 35 0 54 10 68 24 70 44V102Z"); position: relative }
+.panes button::after { content: ""; position: absolute; left: 50%; top: 58%; width: 1.25rem; height: 1.25rem; margin: -.625rem; border-radius: 50%; background: var(--light); transition: scale .25s }
 .panes [aria-checked=true]::after { scale: 1.9 }
 .panes button:focus-visible { outline: none; filter: brightness(1.7) }
 .show img { width: 100%; height: auto; display: block }

@@ -2,11 +2,10 @@ import cairocffi as C, numpy as np, cv2, math, io, random
 import uharfbuzz as hb
 from fontTools.ttLib import TTFont
 from fontTools.pens.recordingPen import DecomposingRecordingPen
-F=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'ruqaa.ttf')
 class Font:
     def __init__(s,p):
         f=TTFont(p); f.flavor=None; b=io.BytesIO(); f.save(b); s.b=b.getvalue(); s.f=hb.Font(hb.Face(s.b)); s.gs=f.getGlyphSet(); s.o=f.getGlyphOrder(); s.u=f['head'].unitsPerEm
-AR=Font(F)
+AR=None   # the art holds no words: those are set by the app
 def hexc(h,a=1): return (int(h[1:3],16)/255,int(h[3:5],16)/255,int(h[5:7],16)/255,a)
 class S:
     def __init__(s,w,h):
